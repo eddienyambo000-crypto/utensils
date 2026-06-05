@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Oreste tableware">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1b1b1e"/>
+      <stop offset="55%" stop-color="#0e0e10"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <radialGradient id="plate" cx="42%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#ebe9e2"/>
+      <stop offset="70%" stop-color="#b8bcc2"/>
+      <stop offset="100%" stop-color="#8b9097"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c9a86a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#c9a86a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+  <ellipse cx="400" cy="500" rx="250" ry="60" fill="#000" opacity="0.4"/>
+  <!-- stacked plates, top view tilted -->
+  <ellipse cx="400" cy="470" rx="240" ry="150" fill="url(#plate)"/>
+  <ellipse cx="400" cy="462" rx="240" ry="150" fill="#0e0e10" opacity="0.0"/>
+  <ellipse cx="400" cy="466" rx="200" ry="124" fill="none" stroke="#0a0a0b" stroke-width="3" opacity="0.4"/>
+  <ellipse cx="400" cy="462" rx="120" ry="74" fill="none" stroke="#0a0a0b" stroke-width="3" opacity="0.35"/>
+  <ellipse cx="400" cy="455" rx="240" ry="150" fill="none" stroke="#fafaf7" stroke-width="3" opacity="0.5"/>
+  <!-- bowl in front -->
+  <path d="M250 560 a150 60 0 0 0 300 0 z" fill="url(#plate)"/>
+  <ellipse cx="400" cy="560" rx="150" ry="46" fill="#0a0a0b"/>
+  <ellipse cx="400" cy="560" rx="150" ry="46" fill="none" stroke="#fafaf7" stroke-width="3" opacity="0.5"/>
+  <text x="400" y="892" text-anchor="middle" fill="#8a8a86" font-family="monospace" font-size="22" letter-spacing="8">TABLEWARE</text>
+  <text x="400" y="932" text-anchor="middle" fill="#5a5a57" font-family="monospace" font-size="15" letter-spacing="6">ORESTE UTENSIL</text>
+</svg>

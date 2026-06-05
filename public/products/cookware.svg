@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Oreste cookware">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1b1b1e"/>
+      <stop offset="55%" stop-color="#0e0e10"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7e9ec"/>
+      <stop offset="48%" stop-color="#b8bcc2"/>
+      <stop offset="62%" stop-color="#8b9097"/>
+      <stop offset="100%" stop-color="#e7e9ec"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c9a86a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#c9a86a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+  <ellipse cx="400" cy="690" rx="230" ry="34" fill="#000" opacity="0.45"/>
+  <g fill="none" stroke="url(#steel)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- saucepan body -->
+    <path d="M250 430 h300 a18 18 0 0 1 18 18 v150 a90 60 0 0 1 -336 0 v-150 a18 18 0 0 1 18 -18 z"/>
+    <!-- rim highlight -->
+    <path d="M250 452 h300" opacity="0.6"/>
+    <!-- handle -->
+    <path d="M568 470 h150 a20 20 0 0 1 20 20 v6"/>
+    <!-- lid knob -->
+    <path d="M386 430 a14 14 0 0 1 28 0" />
+  </g>
+  <text x="400" y="892" text-anchor="middle" fill="#8a8a86" font-family="monospace" font-size="22" letter-spacing="8">COOKWARE</text>
+  <text x="400" y="932" text-anchor="middle" fill="#5a5a57" font-family="monospace" font-size="15" letter-spacing="6">ORESTE UTENSIL</text>
+</svg>

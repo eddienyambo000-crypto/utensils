@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Oreste cutlery">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1b1b1e"/>
+      <stop offset="55%" stop-color="#0e0e10"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="steel2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e7e9ec"/>
+      <stop offset="55%" stop-color="#8b9097"/>
+      <stop offset="100%" stop-color="#e7e9ec"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c9a86a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#c9a86a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+  <ellipse cx="400" cy="700" rx="230" ry="30" fill="#000" opacity="0.45"/>
+  <g fill="url(#steel2)" stroke="#cfd2d6" stroke-width="2">
+    <!-- fork -->
+    <g transform="translate(300 250)">
+      <path d="M-6 0 h12 v140 a10 10 0 0 1 -12 0 z"/>
+      <path d="M-30 0 q0 60 24 70 q24 -10 24 -70 q-6 0 -6 50 q-3 0 -3 -50 h-6 q0 50 -3 50 q-3 0 -3 -50 q-6 0 -6 0 z" transform="translate(0 -2)"/>
+      <rect x="-5" y="150" width="10" height="190" rx="5"/>
+    </g>
+    <!-- knife -->
+    <g transform="translate(400 250)">
+      <path d="M-12 0 q22 4 22 120 q0 30 -22 30 z"/>
+      <rect x="-5" y="150" width="10" height="190" rx="5"/>
+    </g>
+    <!-- spoon -->
+    <g transform="translate(500 250)">
+      <ellipse cx="0" cy="55" rx="30" ry="55"/>
+      <rect x="-5" y="150" width="10" height="190" rx="5"/>
+    </g>
+  </g>
+  <text x="400" y="892" text-anchor="middle" fill="#8a8a86" font-family="monospace" font-size="22" letter-spacing="8">CUTLERY</text>
+  <text x="400" y="932" text-anchor="middle" fill="#5a5a57" font-family="monospace" font-size="15" letter-spacing="6">ORESTE UTENSIL</text>
+</svg>
